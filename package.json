@@ -1,0 +1,30 @@
+{
+  "name": "ai-dev-factory",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SN2Ceva/ai-dev-factory.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/SN2Ceva/ai-dev-factory/issues"
+  },
+  "homepage": "https://github.com/SN2Ceva/ai-dev-factory#readme",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  },
+  "scripts": {
+  "test": "jest"
+}
+}
